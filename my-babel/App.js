@@ -1,0 +1,17 @@
+// App.js
+
+import React, { Component } from 'react';
+// class App extends Component {
+//     render() {
+
+//     }
+// }
+
+function App() {
+    return (
+        <div>
+            <h1>Hello Geeks</h1>
+        </div>
+    );
+}
+export default App;
